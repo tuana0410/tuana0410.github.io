@@ -930,3 +930,13 @@ code,
 .prompt {
   font-family: var(--mono);
 }
+
+/* screenshots inside project cards */
+.file img.card-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 0 12px;
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+}
