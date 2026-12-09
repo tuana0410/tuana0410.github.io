@@ -267,11 +267,11 @@ h1, h2, h3 {
 .avatar {
   width: 150px;
   height: 150px;
-  padding: 26px;
+  padding: 0;
   background: var(--soft);
   border: 2.5px solid var(--ink);
   border-radius: 50%;
-  fill: var(--bar);
+  object-fit: cover;
   shape-rendering: crispEdges;
 }
 
@@ -789,7 +789,7 @@ h1, h2, h3 {
   .avatar {
     width: 116px;
     height: 116px;
-    padding: 20px;
+    padding: 0;
   }
 
   .log li,
